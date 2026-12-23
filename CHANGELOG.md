@@ -2,6 +2,11 @@
 
 Each release is a heading with its tag. The release workflow uses the words under it as the release's notes.
 
+## v2.0.4
+
+- The skill's page shows its explainer: spacesheep.yaml names the space, `space: "@james/sheets-skill"`. It has a working street party budget to type in, how one price reaches the total, and the same request without the skill. Nothing in the skill's words or scripts changes.
+- The folder's hash is `7da78d11d45e`.
+
 ## v2.0.3
 
 - A sheet's working columns go on a tab of their own, named Workings and listed last, so the tab people read shows each figure once. Before, a league table could show its teams twice, beside a "Sort key" of numbers like 7,506,010.998. A list people edit, like the teams, stays on a tab they fill in.
